@@ -1,16 +1,74 @@
-# React + Vite
+# StayBook 🏨
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+StayBook is a modern hotel and accommodation booking web application designed to help users search, explore, and book stays easily. The platform provides a smooth and user-friendly experience for browsing hotels, checking availability, and managing bookings.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* User-friendly and responsive UI
+* Hotel/room listing system
+* Search and filtering functionality
+* Booking management
+* Authentication/Login system
+* Secure backend integration
+* Mobile-friendly design
 
-## React Compiler
+## 🛠️ Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+**Frontend:** React.js, HTML, CSS, JavaScript
 
-## Expanding the ESLint configuration
+**Backend:** Node.js, Express.js
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+**Database:** MongoDB
+
+## 📂 Project Structure
+
+```bash
+StayBook/
+│── frontend/
+│── backend/
+│── public/
+│── src/
+│── package.json
+│── README.md
+```
+
+## ⚙️ Installation & Setup
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/dewangshivankar800-jpg/StayBook-.git
+```
+
+2. Navigate to project directory:
+
+```bash
+cd StayBook-
+```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+## 📸 Screenshots
+
+Add screenshots of your project UI here.
+
+## 🔮 Future Improvements
+
+* Online payment integration
+* Hotel reviews & ratings
+* Advanced search filters
+* Real-time booking updates
+
+## 👨‍💻 Developer
+
+Developed by **Dewang Shivankar**
